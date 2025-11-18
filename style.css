@@ -1,0 +1,144 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: "Poppins", sans-serif; */
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  background: #8aa8ab;
+  /* color: #333; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding-top: 40px;
+}
+.box {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h1 {
+  color: #b0323a;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+/* Input + button row */
+#todo-input {
+  padding: 10px 14px;
+  border: 2px solid #c7dbe6;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  width: 260px;
+  transition: border-color 0.3s ease;
+}
+
+#todo-input:focus {
+  border-color: #ea2e00;
+}
+
+#add-btn {
+  background: #ea2e00;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  margin-left: 10px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#add-btn:hover {
+  background: #cd310acc;
+}
+
+/* Todo list container */
+#todo-list {
+  list-style: none;
+  margin-top: 25px;
+  width: 320px;
+  padding: 0;
+}
+
+#todo-list li {
+  background: #ffffff;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#todo-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Text styling */
+#todo-list span {
+  flex: 1;
+  margin: 0 12px;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+#todo-list button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-left: 5px;
+  transition: all 0.2s ease;
+}
+
+#todo-list button:first-of-type {
+  background: #ffd700;
+  color: #444;
+}
+
+#todo-list button:first-of-type:hover {
+  background: #e3d36b;
+}
+
+#todo-list button:last-of-type {
+  background: #ea2e00;
+  color: #fff;
+}
+
+#todo-list button:last-of-type:hover {
+  background: #d45050;
+}
+
+/* Checkbox spacing */
+input[type="checkbox"] {
+  transform: scale(1.2);
+  accent-color: #6b9ac4;
+}
